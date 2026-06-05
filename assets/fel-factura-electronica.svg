@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" role="img" aria-labelledby="title desc">
+  <title id="title">FEL Factura Electronica</title>
+  <desc id="desc">Sello visual de factura electronica FEL.</desc>
+  <rect width="360" height="190" rx="8" fill="#ffffff"/>
+  <rect x="6" y="6" width="348" height="178" rx="6" fill="#ffffff" stroke="#164e63" stroke-width="4"/>
+  <g fill="none" stroke="#164e63" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 118V70c0-19 13-33 32-33h18" stroke-width="14"/>
+    <path d="M62 80h36" stroke-width="12"/>
+    <path d="M116 122V44h56" stroke-width="14"/>
+    <path d="M118 82h46" stroke-width="12"/>
+    <path d="M118 122h58" stroke-width="12"/>
+    <path d="M200 42v80h54" stroke-width="14"/>
+  </g>
+  <g fill="#164e63">
+    <circle cx="82" cy="56" r="8"/>
+    <rect x="278" y="35" width="38" height="88" rx="4"/>
+  </g>
+  <rect x="287" y="45" width="20" height="60" fill="#ffffff"/>
+  <path d="M292 55h10M292 68h10M292 81h10M292 94h10" stroke="#164e63" stroke-width="4" stroke-linecap="round"/>
+  <path d="M42 145h276" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <text x="180" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#164e63">Factura Electronica</text>
+</svg>
